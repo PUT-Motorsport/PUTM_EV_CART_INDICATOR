@@ -5344,7 +5344,7 @@
 			)
 		)
 		(property "Value" "D_TVS_Unidir"
-			(at 220.345 53.975 90)
+			(at 222.885 53.975 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7184,7 +7184,7 @@
 			)
 		)
 		(property "Value" "D_TVS_Unidir"
-			(at 231.14 53.975 90)
+			(at 236.855 53.975 90)
 			(effects
 				(font
 					(size 1.27 1.27)

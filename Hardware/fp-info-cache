@@ -1,4 +1,4 @@
-25224781187196250
+25230056323437145
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -59192,6 +59192,13 @@ heatsink
 0
 0
 Include
+824031815
+824031815-5
+TVS Diode (Uni-directional)
+0
+2
+2
+Include
 Cytat
 
 
@@ -59226,6 +59233,20 @@ Relay or Contactor
 0
 4
 4
+Include
+SM4T82AY
+SMA_UD
+TVS Diode (Uni-directional)
+0
+2
+2
+Include
+SODFL5026X125N
+DO-221AC(SMA-FL)
+Zener Diode
+0
+2
+2
 Include
 TB00150008BE
 TB001-500-08BE-1
