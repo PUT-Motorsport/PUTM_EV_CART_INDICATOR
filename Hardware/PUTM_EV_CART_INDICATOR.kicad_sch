@@ -821,156 +821,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D_TVS"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_TVS"
-				(at 0 -2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Bidirectional transient-voltage-suppression diode"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "diode TVS thyrector"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "D_TVS_0_1"
-				(polyline
-					(pts
-						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_TVS_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:D_Zener"
 			(pin_numbers
 				(hide yes)
@@ -5063,76 +4913,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_TVS")
-		(at 213.36 38.1 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "194f25bd-face-43b9-9053-12a345e5ea7b")
-		(property "Reference" "D10"
-			(at 216.535 36.8299 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D_TVS"
-			(at 216.535 39.3699 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Include:SM4T82AY"
-			(at 213.36 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.pl/ProductDetail/STMicroelectronics/SMAJ40A-TR?qs=Xb9coVcBX5efWcd556ZCMQ%3D%3D"
-			(at 213.36 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 213.36 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "d63f7584-9452-45e9-8180-63ada65bf1da")
-		)
-		(pin "1"
-			(uuid "1400e80e-0f01-4e59-9128-d14e8255124c")
-		)
-		(instances
-			(project "PUTM_EV_CART_INDICATOR"
-				(path "/273ec47a-aafc-4766-bd44-1878375efcdd"
-					(reference "D10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "LED_1")
 		(lib_id "Device:LED")
 		(at 93.98 140.97 180)
@@ -5540,6 +5320,144 @@
 			(project "PUTM_EV_CART_INDICATOR"
 				(path "/273ec47a-aafc-4766-bd44-1878375efcdd"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 225.425 38.1 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3fdc60c3-673a-4cf8-bdba-5457c348ab73")
+		(property "Reference" "D25"
+			(at 228.6 36.8299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D_TVS_Unidir"
+			(at 220.345 53.975 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+			(at 225.425 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.pl/ProductDetail/Panjit/PJSD03W_R1_00001?qs=sPbYRqrBIVlb%2FBgxx9evWg%3D%3D"
+			(at 225.425 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 225.425 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "679294e7-cb64-49c1-a500-80204ac9b169")
+		)
+		(pin "1"
+			(uuid "1f662b72-3a04-46db-8253-60aff6f441d8")
+		)
+		(instances
+			(project "PUTM_EV_CART_INDICATOR"
+				(path "/273ec47a-aafc-4766-bd44-1878375efcdd"
+					(reference "D25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 186.69 37.465 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4513cf06-2df3-4082-8694-38af85c2c40a")
+		(property "Reference" "D19"
+			(at 189.865 36.1949 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D_TVS_Unidir"
+			(at 179.07 53.975 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMB-SMC_Universal_Handsoldering"
+			(at 186.69 37.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.pl/ProductDetail/Vishay-General-Semiconductor/SMCJ24AHE3_A-H?qs=wnTfsH77Xs42KPbMCy7t1A%3D%3D"
+			(at 186.69 37.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 186.69 37.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e0703624-4ddc-4ac7-ae2b-44b11df38549")
+		)
+		(pin "1"
+			(uuid "d78f0e0b-5611-4612-bd44-bc94851abecc")
+		)
+		(instances
+			(project "PUTM_EV_CART_INDICATOR"
+				(path "/273ec47a-aafc-4766-bd44-1878375efcdd"
+					(reference "D19")
 					(unit 1)
 				)
 			)
@@ -6086,76 +6004,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_TVS")
-		(at 225.425 38.1 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "58262a20-725a-4041-a167-1553acd457bf")
-		(property "Reference" "D11"
-			(at 228.6 36.8299 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D_TVS"
-			(at 228.6 39.3699 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Include:SM4T82AY"
-			(at 225.425 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.pl/ProductDetail/STMicroelectronics/SMAJ40A-TR?qs=Xb9coVcBX5efWcd556ZCMQ%3D%3D"
-			(at 225.425 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 225.425 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "0d3996ae-00ca-478f-9922-e183a70037c4")
-		)
-		(pin "1"
-			(uuid "1b73ed18-43c5-4d85-bd6d-082eb910ea9f")
-		)
-		(instances
-			(project "PUTM_EV_CART_INDICATOR"
-				(path "/273ec47a-aafc-4766-bd44-1878375efcdd"
-					(reference "D11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 170.815 153.67 0)
 		(unit 1)
@@ -6351,44 +6199,34 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_TVS")
-		(at 197.485 38.1 90)
+		(lib_id "Device:D_Zener")
+		(at 169.545 39.37 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6f548d92-cf16-4006-8091-ef70b812bcb7")
-		(property "Reference" "D9"
-			(at 200.66 36.8299 90)
+		(uuid "74177d8e-e429-4dd0-90ae-fe6ddc225e66")
+		(property "Reference" "D22"
+			(at 172.72 38.0999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "D_TVS"
-			(at 200.66 39.3699 90)
+		(property "Value" "D_TVS_Unidir"
+			(at 165.1 53.975 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Include:SM4T82AY"
-			(at 197.485 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.pl/ProductDetail/STMicroelectronics/SMAJ40A-TR?qs=Xb9coVcBX5efWcd556ZCMQ%3D%3D"
-			(at 197.485 38.1 0)
+		(property "Footprint" "Include:824031815"
+			(at 169.545 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6396,8 +6234,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 197.485 38.1 0)
+		(property "Datasheet" "https://www.mouser.pl/ProductDetail/Wurth-Elektronik/824031815?qs=1Kr7Jg1SGW8oN9OQTEaGOA%3D%3D"
+			(at 169.545 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 169.545 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6406,15 +6253,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "db499481-817c-485d-a734-2c9b9e857ecd")
+			(uuid "5c5887b4-7413-401a-842f-a7454679f7d6")
 		)
 		(pin "1"
-			(uuid "fef65ab9-ac38-4489-a43a-fe54ff6ba958")
+			(uuid "fad10476-7ace-4454-a08e-dbce4c07f531")
 		)
 		(instances
 			(project "PUTM_EV_CART_INDICATOR"
 				(path "/273ec47a-aafc-4766-bd44-1878375efcdd"
-					(reference "D9")
+					(reference "D22")
 					(unit 1)
 				)
 			)
@@ -6723,6 +6570,75 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Zener")
+		(at 213.36 38.1 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8b062a88-675b-4cee-8155-4991103e970c")
+		(property "Reference" "D24"
+			(at 216.535 36.8299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D_TVS_Unidir"
+			(at 208.28 53.975 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+			(at 213.36 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.pl/ProductDetail/Panjit/PJSD03W_R1_00001?qs=sPbYRqrBIVlb%2FBgxx9evWg%3D%3D"
+			(at 213.36 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 213.36 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b8ea8113-7682-45f6-85ad-5bddd4418284")
+		)
+		(pin "1"
+			(uuid "747aff83-21e5-47b6-900c-d9ac823d66ab")
+		)
+		(instances
+			(project "PUTM_EV_CART_INDICATOR"
+				(path "/273ec47a-aafc-4766-bd44-1878375efcdd"
+					(reference "D24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Fuse_Small")
 		(at 71.12 30.48 180)
 		(unit 1)
@@ -7008,44 +6924,34 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_TVS")
-		(at 238.125 38.1 90)
+		(lib_id "Device:D_Zener")
+		(at 153.035 39.37 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9a59a2ad-8384-4404-959c-7461cb1680fe")
-		(property "Reference" "D12"
-			(at 241.3 36.8299 90)
+		(uuid "9db88970-7028-4a7a-985d-724f2ef8b9b5")
+		(property "Reference" "D21"
+			(at 156.21 38.0999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "D_TVS"
-			(at 241.3 39.3699 90)
+		(property "Value" "D_TVS_Unidir"
+			(at 148.59 53.975 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Include:SM4T82AY"
-			(at 238.125 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.pl/ProductDetail/STMicroelectronics/SMAJ40A-TR?qs=Xb9coVcBX5efWcd556ZCMQ%3D%3D"
-			(at 238.125 38.1 0)
+		(property "Footprint" "Include:824031815"
+			(at 153.035 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7053,8 +6959,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 238.125 38.1 0)
+		(property "Datasheet" "https://www.mouser.pl/ProductDetail/Wurth-Elektronik/824031815?qs=1Kr7Jg1SGW8oN9OQTEaGOA%3D%3D"
+			(at 153.035 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 153.035 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7063,15 +6978,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "9ab535cc-ad35-4151-9fbe-9da57e3fab4a")
+			(uuid "3fbd03c3-de1f-477e-9aef-12f51c803b90")
 		)
 		(pin "1"
-			(uuid "16c3af1a-9c50-43fb-ad5b-d31eece12516")
+			(uuid "88631595-aabf-4ec1-9f45-ba48eed1a9b6")
 		)
 		(instances
 			(project "PUTM_EV_CART_INDICATOR"
 				(path "/273ec47a-aafc-4766-bd44-1878375efcdd"
-					(reference "D12")
+					(reference "D21")
 					(unit 1)
 				)
 			)
@@ -7251,6 +7166,75 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Zener")
+		(at 238.125 38.1 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a241d82f-70d1-48db-adca-400f6c1a7580")
+		(property "Reference" "D23"
+			(at 241.3 36.8299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D_TVS_Unidir"
+			(at 231.14 53.975 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMB-SMC_Universal_Handsoldering"
+			(at 238.125 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.pl/ProductDetail/Vishay-General-Semiconductor/SMCJ24AHE3_A-H?qs=wnTfsH77Xs42KPbMCy7t1A%3D%3D"
+			(at 238.125 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 238.125 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "24f0d575-65c7-4421-8db2-9bc2ee365368")
+		)
+		(pin "1"
+			(uuid "a3117a9a-607b-439b-a703-3b78d6aa243a")
+		)
+		(instances
+			(project "PUTM_EV_CART_INDICATOR"
+				(path "/273ec47a-aafc-4766-bd44-1878375efcdd"
+					(reference "D23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 140.97 99.695 0)
 		(unit 1)
@@ -7314,76 +7298,6 @@
 			(project "PUTM_EV_CART_INDICATOR"
 				(path "/273ec47a-aafc-4766-bd44-1878375efcdd"
 					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 153.035 39.37 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b997a894-70b3-463e-90a7-436a1a48aced")
-		(property "Reference" "D14"
-			(at 156.21 38.0999 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D_TVS"
-			(at 156.21 40.6399 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Include:SM4T82AY"
-			(at 153.035 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.pl/ProductDetail/STMicroelectronics/SMAJ40A-TR?qs=Xb9coVcBX5efWcd556ZCMQ%3D%3D"
-			(at 153.035 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 153.035 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "186efc65-74c9-4a19-91ea-33fc77b5bbcf")
-		)
-		(pin "1"
-			(uuid "391e7c3a-6161-49dd-b339-b62a950f6029")
-		)
-		(instances
-			(project "PUTM_EV_CART_INDICATOR"
-				(path "/273ec47a-aafc-4766-bd44-1878375efcdd"
-					(reference "D14")
 					(unit 1)
 				)
 			)
@@ -7779,76 +7693,6 @@
 			(project "Cart"
 				(path "/273ec47a-aafc-4766-bd44-1878375efcdd"
 					(reference "#PWR043")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 169.545 39.37 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cec0e02f-d5b9-4fbb-aecf-faae50e1e0f7")
-		(property "Reference" "D13"
-			(at 172.72 38.0999 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D_TVS"
-			(at 172.72 40.6399 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Include:SM4T82AY"
-			(at 169.545 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.pl/ProductDetail/STMicroelectronics/SMAJ40A-TR?qs=Xb9coVcBX5efWcd556ZCMQ%3D%3D"
-			(at 169.545 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 169.545 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "0360b8cd-fd25-4f31-8723-fedb7ada6dfb")
-		)
-		(pin "1"
-			(uuid "9e9ac9c3-7676-4ed2-b168-243b2a699ddd")
-		)
-		(instances
-			(project "PUTM_EV_CART_INDICATOR"
-				(path "/273ec47a-aafc-4766-bd44-1878375efcdd"
-					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -8307,6 +8151,75 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
+		(at 197.485 38.1 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f2da9597-c313-479b-bc2f-813ef1ec0aa4")
+		(property "Reference" "D20"
+			(at 200.66 36.8299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D_TVS_Unidir"
+			(at 192.405 53.975 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMB-SMC_Universal_Handsoldering"
+			(at 197.485 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.pl/ProductDetail/Vishay-General-Semiconductor/SMCJ24AHE3_A-H?qs=wnTfsH77Xs42KPbMCy7t1A%3D%3D"
+			(at 197.485 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 197.485 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7e8cae06-ee91-49b1-89d7-9cc0228202d3")
+		)
+		(pin "1"
+			(uuid "c0cb2801-cb54-47e6-ae5f-0e82c77264a1")
+		)
+		(instances
+			(project "PUTM_EV_CART_INDICATOR"
+				(path "/273ec47a-aafc-4766-bd44-1878375efcdd"
+					(reference "D20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
 		(at 93.98 34.29 270)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8584,76 +8497,6 @@
 			(project ""
 				(path "/273ec47a-aafc-4766-bd44-1878375efcdd"
 					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 186.69 37.465 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fa4343a3-32f5-4d3a-ae12-b9d92a1db566")
-		(property "Reference" "D15"
-			(at 189.865 36.1949 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D_TVS"
-			(at 189.865 38.7349 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Include:SM4T82AY"
-			(at 186.69 37.465 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.pl/ProductDetail/STMicroelectronics/SMAJ40A-TR?qs=Xb9coVcBX5efWcd556ZCMQ%3D%3D"
-			(at 186.69 37.465 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 186.69 37.465 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "342207ba-01d7-406a-846b-a7ebdefadbef")
-		)
-		(pin "1"
-			(uuid "5c4a0468-da8f-477c-af63-ec49eb4006bd")
-		)
-		(instances
-			(project "PUTM_EV_CART_INDICATOR"
-				(path "/273ec47a-aafc-4766-bd44-1878375efcdd"
-					(reference "D15")
 					(unit 1)
 				)
 			)
