@@ -4661,6 +4661,17 @@
 				)
 			)
 		)
+		(property "Manufacturer_Part_Number" "512-BS170 "
+			(at 168.91 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "ec6d7ddb-7c77-4d25-a226-0dddf5c84730")
 		)
@@ -4937,7 +4948,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "863-NRVS1MFL "
+		(property "Manufacturer_Part_Number" ""
+			(at 153.67 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "863-NRVS1MFL "
 			(at 153.67 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -5050,7 +5072,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "863-NRVS1MFL "
+		(property "Manufacturer_Part_Number" ""
+			(at 120.65 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "863-NRVS1MFL "
 			(at 120.65 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -5547,7 +5580,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "863-NRVS1MFL "
+		(property "Manufacturer_Part_Number" ""
+			(at 120.65 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "863-NRVS1MFL "
 			(at 120.65 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5909,6 +5953,17 @@
 		)
 		(property "DigiKey Part Number" ""
 			(at 241.3 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "SI2347DS-T1-GE3"
+			(at 241.3 39.37 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7012,6 +7067,17 @@
 				)
 			)
 		)
+		(property "Mouser Part Number" "--"
+			(at 161.29 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "62810288-3191-484b-b7d0-5052047476c6")
 		)
@@ -7161,6 +7227,17 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 161.29 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "--"
 			(at 161.29 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -7601,7 +7678,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "KDV08DR300ET"
+		(property "Manufacturer_Part_Number" ""
 			(at 133.35 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -7612,7 +7689,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "588-KDV08DR300ET"
+		(property "Mouser Part Number" ""
 			(at 133.35 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -7725,7 +7802,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "KDV08DR300ET"
+		(property "Manufacturer_Part_Number" ""
 			(at 134.62 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7736,7 +7813,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "588-KDV08DR300ET"
+		(property "Mouser Part Number" ""
 			(at 134.62 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -8024,6 +8101,17 @@
 			)
 		)
 		(property "Description" "0.5A Id, 60V Vds, N-Channel MOSFET, TO-92"
+			(at 168.91 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "512-BS170 "
 			(at 168.91 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -8476,7 +8564,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "863-NRVS1MFL "
+		(property "Manufacturer_Part_Number" ""
+			(at 153.67 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "863-NRVS1MFL "
 			(at 153.67 33.02 0)
 			(hide yes)
 			(show_name no)

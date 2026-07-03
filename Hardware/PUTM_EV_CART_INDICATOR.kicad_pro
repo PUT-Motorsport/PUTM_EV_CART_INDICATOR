@@ -684,7 +684,7 @@
           "group_by": false,
           "label": "Mouser Part Number",
           "name": "Mouser Part Number",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -791,7 +791,7 @@
         "uuid": "273ec47a-aafc-4766-bd44-1878375efcdd"
       }
     ],
-    "used_designators": "R11-13,R23-24,R75-76,U1,Q1-2,Q4,F2,C3-4,D1-10,#PWR23,#PWR44,#PWR47-54,#PWR88-89,#PWR91-96,K3-4",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
